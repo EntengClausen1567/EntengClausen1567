@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm EntengClausen1567 🛰️
 
-<!--
-**EntengClausen1567/EntengClausen1567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Mobile developer.
 
-Here are some ideas to get you started:
+> Hello, I'm a frontend developer. Getting better at Rust. SQL tinkerer. Into film photography. 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `JavaScript & Node.js` · `JavaScript & React` · `Lua` · `Rust` · `Rust & Linux` · `C`
+
+### Who am I
+
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Portuguese and Lithuanian
+
+### When I'm not coding
+
+- Into running
+- Trying to keep the plants alive
